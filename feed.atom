@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-03T22:28:30.579Z</id>
+    <id>urn:2026-12-04T11:47:12.211Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-03T22:28:30.579Z</updated>
+    <updated>2026-12-04T11:47:12.211Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Localize a React App for German-Speaking Users with i18next]]></title>
+        <id>6b120e2e36eb2314b84420d5</id>
+        <link href="https://www.freecodecamp.org/news/localize-react-app-german-i18next/"/>
+        <updated>2026-12-04T00:49:50.000Z</updated>
+        <summary type="html"><![CDATA[If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Deploy Genkit Apps on Cloudflare Workers]]></title>
         <id>6b119ff79e7a3c1966d84f64</id>
@@ -175,16 +185,6 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
 Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Wearables Can Turn Your Body Into a Dashboard]]></title>
-        <id>6b0740e9d9c19e6e465e6cbf</id>
-        <link href="https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/"/>
-        <updated>2026-11-25T20:11:21.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f]]></summary>
-        <author>
-            <name>Shradha Puri</name>
         </author>
     </entry>
     <entry>
