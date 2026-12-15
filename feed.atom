@@ -1,10 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-14T11:11:50.419Z</id>
+    <id>urn:2026-12-15T17:13:56.947Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T11:11:50.419Z</updated>
+    <updated>2026-12-15T17:13:56.947Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[frame-sizing]]></title>
+        <id>https://css-tricks.com/?page_id=399644</id>
+        <link href="https://css-tricks.com/almanac/properties/f/frame-sizing/"/>
+        <updated>2026-12-15T14:50:05.000Z</updated>
+        <summary type="html"><![CDATA[The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.
+frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debugging Mobile Applications On Real Devices]]></title>
+        <id>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</id>
+        <link href="https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"/>
+        <updated>2026-12-15T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena]]></title>
+        <id>6b208df72dc25ad043ca9864</id>
+        <link href="https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/"/>
+        <updated>2026-12-15T00:46:47.000Z</updated>
+        <summary type="html"><![CDATA[Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.]]></summary>
+        <author>
+            <name>Samuel Emediong Thomas</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build an AI Agent with Encryption and Cryptographic Authorization]]></title>
+        <id>6b20365f149b2e02bf9175e2</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/"/>
+        <updated>2026-12-14T18:33:02.000Z</updated>
+        <summary type="html"><![CDATA[AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces]]></summary>
+        <author>
+            <name>Syed Zubeen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clarifying random() Cache]]></title>
+        <id>https://css-tricks.com/?p=398198</id>
+        <link href="https://css-tricks.com/css-random-cache/"/>
+        <updated>2026-12-14T14:48:55.000Z</updated>
+        <summary type="html"><![CDATA["Cache" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.
+Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Weight Space Programming Explained]]></title>
         <id>6b1c2d8c4c030a962e79ea46</id>
@@ -171,26 +223,6 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS]]></title>
-        <id>6b16c8faf6b7d6fe39c7f860</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/"/>
-        <updated>2026-12-07T14:55:53.000Z</updated>
-        <summary type="html"><![CDATA[Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi]]></summary>
-        <author>
-            <name>Daria Filozop</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Changed in DMARC in 2026? How to Update Your Records for RFC 9989]]></title>
-        <id>6b16c80352129e28ee2b8462</id>
-        <link href="https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/"/>
-        <updated>2026-12-07T14:51:47.000Z</updated>
-        <summary type="html"><![CDATA[If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your]]></summary>
-        <author>
-            <name>Furqan Ashraf</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Strings in text-overflow: A Win for Truncated Text!]]></title>
         <id>https://css-tricks.com/?p=398723</id>
         <link href="https://css-tricks.com/css-text-overflow-strings/"/>
@@ -304,28 +336,6 @@ RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and
 Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Kevin Powell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What’s !important Newsletter #22]]></title>
-        <id>https://css-tricks.com/?post_type=newsletters&amp;p=398637</id>
-        <link href="https://css-tricks.com/newsletter/whats-important-22/"/>
-        <updated>2026-11-23T19:33:31.000Z</updated>
-        <summary type="html"><![CDATA[Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!
-What’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using Fallbacks for a Robust Front-End]]></title>
-        <id>https://css-tricks.com/?p=396490</id>
-        <link href="https://css-tricks.com/using-frontend-fallbacks/"/>
-        <updated>2026-11-23T14:21:44.000Z</updated>
-        <summary type="html"><![CDATA[It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.
-Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Steve Frenzel</name>
         </author>
     </entry>
     <entry>
