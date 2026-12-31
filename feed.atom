@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-30T03:53:23.421Z</id>
+    <id>urn:2026-12-31T03:59:33.179Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-30T03:53:23.421Z</updated>
+    <updated>2026-12-31T03:59:33.179Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -323,16 +323,6 @@ Expanded Font Fallbacks originally handwritten and published with love on CSS-Tr
 alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
-        <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
-        <link href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"/>
-        <updated>2026-12-01T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Naima Nasrullah)</name>
         </author>
     </entry>
 </feed>
